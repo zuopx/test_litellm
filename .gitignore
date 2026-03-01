@@ -1,0 +1,21 @@
+# Logs
+logs/
+
+# Python virtual environment
+.venv/
+
+# Environment variables (contains secrets)
+.env
+
+# Claude Code project settings (contains auth token)
+.claude/
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor
+*.swp
+*.swo
+*~
